@@ -1,6 +1,6 @@
 import logging
 
-import app.logging
+import app.logging_config
 
 from app.database import Base, engine
 from fastapi import FastAPI, HTTPException, Depends
