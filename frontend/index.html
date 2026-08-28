@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Banking System</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>Banking System</h1>
+            <p>Your personal banking dashboard</p>
+        </header>
+
+
+        <!-- Account -->
+        <section class="card account-card">
+            <h2>Account</h2>
+
+            <div class="account-search">
+                <input
+                    id="accountId"
+                    type="number"
+                    placeholder="Account ID"
+                >
+
+                <button onclick="getAccount()">
+                    Find account
+                </button>
+            </div>
+
+            <div id="accountResult"></div>
+        </section>
+
+        <section class="card">
+            <h2>Users</h2>
+
+            <div class="user-operation">
+                <h3>Create user</h3>
+
+                <input
+                    id="userName"
+                    type="text"
+                    placeholder="User name"
+                >
+
+                <button onclick="createUser()">
+                    Create user
+                </button>
+
+                <div id="createUserResult"></div>
+            </div>
+            <section class="card">
+                <h2>Create Account</h2>
+
+                <input
+                    id="createAccountUserId"
+                    type="number"
+                    placeholder="User ID"
+                >
+
+                <input
+                    id="createAccountBalance"
+                    type="number"
+                    step="0.01"
+                    placeholder="Initial balance"
+                >
+
+                <button onclick="createAccount()">
+                    Create account
+                </button>
+
+                <div id="createAccountResult"></div>
+            </section>
+
+            <div class="user-operation">
+                <h3>Find user</h3>
+
+                <input
+                    id="userId"
+                    type="number"
+                    placeholder="User ID"
+                >
+
+                <button onclick="getUser()">
+                    Find user
+                </button>
+
+                <div id="userResult"></div>
+            </div>
+        </section>
+
+        <!-- Transactions -->
+        <section class="card">
+            <h2>Transaction History</h2>
+
+            <div id="transactionsResult"></div>
+        </section>
+
+
+        <!-- Deposit / Withdraw -->
+        <div class="operations-grid">
+
+            <section class="card operation-card">
+                <h2>Deposit</h2>
+
+                <input
+                    id="depositAccountId"
+                    type="number"
+                    placeholder="Account ID"
+                >
+
+                <input
+                    id="depositAmount"
+                    type="number"
+                    step="0.01"
+                    placeholder="Amount"
+                >
+
+                <button onclick="deposit()">
+                    Deposit
+                </button>
+
+                <div id="depositResult"></div>
+            </section>
+
+
+            <section class="card operation-card">
+                <h2>Withdraw</h2>
+
+                <input
+                    id="withdrawAccountId"
+                    type="number"
+                    placeholder="Account ID"
+                >
+
+                <input
+                    id="withdrawAmount"
+                    type="number"
+                    step="0.01"
+                    placeholder="Amount"
+                >
+
+                <button onclick="withdraw()">
+                    Withdraw
+                </button>
+
+                <div id="withdrawResult"></div>
+            </section>
+
+        </div>
+
+
+        <!-- Transfer -->
+        <section class="card transfer-card">
+            <h2>Transfer</h2>
+
+            <div class="transfer-fields">
+
+                <input
+                    id="fromAccountId"
+                    type="number"
+                    placeholder="From account"
+                >
+
+                <input
+                    id="toAccountId"
+                    type="number"
+                    placeholder="To account"
+                >
+
+                <input
+                    id="transferAmount"
+                    type="number"
+                    step="0.01"
+                    placeholder="Amount"
+                >
+
+                <button onclick="transfer()">
+                    Transfer
+                </button>
+
+            </div>
+
+            <div id="transferResult"></div>
+        </section>
+
+    </main>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
